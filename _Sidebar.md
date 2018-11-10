@@ -2,7 +2,7 @@
 2.  [The FTC Control System](https://github.com/RBHS-FTC/ftc_app/wiki/The-FTC-Control-System)
 3.  [Resources](https://github.com/RBHS-FTC/ftc_app/wiki/Resources)
 4.  [Project Setup](https://github.com/RBHS-FTC/ftc_app/wiki/Project-Setup)
-5.  [Android Studio Tutorial](https://github.com/RBHS-FTC/ftc_app/wiki/Android-Studio_Tutorial)
+5.  [Android Studio Tutorial](https://github.com/RBHS-FTC/ftc_app/wiki/Android-Studio-Tutorial)
 3.  [Setting Up the Physical Robot](https://github.com/RBHS-FTC/ftc_app/wiki/Setting-Up-The-Physical-Robot)
 3.  [Advanced Topics](https://github.com/RBHS-FTC/ftc_app/wiki/Advanced-Topics)
 4.  [Troubleshooting](https://github.com/RBHS-FTC/ftc_app/wiki/Troubleshooting)
