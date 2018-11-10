@@ -7,3 +7,5 @@ Online documentation for the [FTC Java API](http://ftctechnh.github.io/ftc_app/d
 ## Discord Setup
 Talk to Scott or Rowan regarding an invite link.
 
+## Help
+Go to the [troubleshooting](https://github.com/RBHS-FTC/ftc_app/wiki/Troubleshooting) page. **Remember Always Google Your Error Message Before Asking For Help**
