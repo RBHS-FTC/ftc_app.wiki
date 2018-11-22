@@ -5,7 +5,8 @@ To program the robots we use Android Studio to write our OP modes(series of scri
 Online documentation for the [FTC Java API](http://ftctechnh.github.io/ftc_app/doc/javadoc/index.html)
 
 ## Discord Setup
-Talk to Scott or Rowan regarding an invite link.
+https://discord.gg/kUXcKAb
+Please have the Android/IOS app installed with notifications enabled for the programming team. We send out important announcements.
 
 ## Help
 **Remember Always Google Your Error Message Before Asking For Help**
