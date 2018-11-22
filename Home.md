@@ -8,4 +8,7 @@ Online documentation for the [FTC Java API](http://ftctechnh.github.io/ftc_app/d
 Talk to Scott or Rowan regarding an invite link.
 
 ## Help
-Go to the [troubleshooting](https://github.com/RBHS-FTC/ftc_app/wiki/Troubleshooting) page. **Remember Always Google Your Error Message Before Asking For Help**
+**Remember Always Google Your Error Message Before Asking For Help**
+1. Check if you need to update your Android Studio installation. You'll be surprised about how many problems are solved because of this.
+2. Google your error message that Android Studio gives you.
+3. Check the rest of the pages on this wiki.
